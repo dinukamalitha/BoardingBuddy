@@ -1,0 +1,5 @@
+# Local development stack — placeholder.
+# To include: postgis, kafka (KRaft mode, no ZooKeeper), keycloak, minio,
+# gateway, user-service, listing-service, search-service, review-service,
+# moderation-service, notification-service.
+services: {}

@@ -1,0 +1,21 @@
+# Gradle / Java
+.gradle/
+build/
+out/
+*.class
+
+# IDE
+.idea/
+*.iml
+.vs/
+.vscode/
+
+# Frontend
+node_modules/
+.next/
+
+# Env / OS
+.env
+*.log
+.DS_Store
+Thumbs.db
